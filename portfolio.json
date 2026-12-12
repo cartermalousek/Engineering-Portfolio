@@ -1,7 +1,7 @@
 {
   "schema": "suspension-portfolio/1",
-  "rev": 40,
-  "rev_id": "ggokqi4m",
+  "rev": 41,
+  "rev_id": "94ueo7jp",
   "updated": "2026-12-12",
   "site": {
     "title": "Baja Race Truck Engineering Portfolio",
@@ -530,7 +530,7 @@
           "signed": true,
           "zero": false,
           "min_span": 2,
-          "note": "Negative means the top of the tire leans inboard. 6.7° of change over the full travel.",
+          "note": "Negative means the top of the tire leans inboard. Camber changes 6.7° over the full travel.",
           "x_label": "Wheel travel",
           "model": "front",
           "band": null,
@@ -3498,7 +3498,7 @@
           "signed": false,
           "zero": true,
           "min_span": 0,
-          "note": "Uses the 106 in wheelbase and an estimated 32 in center of gravity height. Inside the target band from full bump to about 9 in of droop.",
+          "note": "Uses the 106 in wheelbase and a center of gravity estimated at 32 in high. It stays inside the target band from full bump to about 9 in of droop.",
           "x_label": "Axle travel",
           "model": "rear",
           "band": [
@@ -9216,7 +9216,7 @@
           ]
         }
       ],
-      "charts_note": "Anti-squat, pinion rotation, wheelbase change and the motion ratios come from the same CAD-hardpoint model as the interactive figure. Roll center height and roll steer come from a separate 3D analysis of the side and top views, checked with a second, independent calculation. Hover a chart, or tab to it and use the arrow keys, to read values.",
+      "charts_note": "Anti-squat, pinion rotation, wheelbase change, and the motion ratios come from the same CAD-hardpoint model as the interactive figure. Roll center height and roll steer come from a separate 3D analysis of the side and top views, checked with a second, independent calculation. Hover a chart, or tab to it and use the arrow keys, to read values.",
       "lead": "model",
       "link": "https://cartermalousek.github.io/Engineering-Portfolio/#rear-suspension"
     }
@@ -58885,5 +58885,5 @@
       }
     }
   },
-  "exported_at": "2026-12-12T17:53:36.794Z"
+  "exported_at": "2026-12-12T18:00:41.369Z"
 }
