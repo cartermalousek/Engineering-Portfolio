@@ -75,6 +75,7 @@ Results:
 
 Kinematic curves (plotted on the page, computed from the CAD geometry):
 - Camber (degrees): −1.1° at full droop, 0.0° at ride, −5.9° at full bump, highest +0.8° at −3.9 in
+- Caster change (degrees): −6.4° at full droop, 0.0° at ride, +5.3° at full bump
 - Roll center height (in): +10.8 in at full droop, +5.1 in at ride, −2.4 in at full bump, highest +12.1 in at −6.9 in
 - Track change per side (in): −2.11 in at full droop, 0.00 in at ride, +0.19 in at full bump, highest +0.31 in at +4.7 in
 - Coilover motion ratio (in per in): 0.51 at full droop, 0.47 at ride, 0.47 at full bump
