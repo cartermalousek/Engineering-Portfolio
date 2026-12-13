@@ -3,7 +3,7 @@
 Agent brief exported from the portfolio site. Use only the facts here when writing applications; don’t add numbers, tools or claims that aren’t listed.
 
 Portfolio: https://cartermalousek.github.io/Engineering-Portfolio/
-Last published: 2026-12-12
+Last published: 2026-12-13
 
 ## Profile
 
@@ -74,10 +74,8 @@ Results:
 - Improved bump steer over stock
 
 Kinematic curves (plotted on the page, computed from the CAD geometry):
-- Camber (degrees): −1.1° at full droop, 0.0° at ride, −5.9° at full bump, highest +0.8° at −3.9 in
-- Caster change (degrees): −6.4° at full droop, 0.0° at ride, +5.3° at full bump
-- Roll center height (in): +10.8 in at full droop, +5.1 in at ride, −2.4 in at full bump, highest +12.1 in at −6.9 in
-- Track change per side (in): −2.11 in at full droop, 0.00 in at ride, +0.19 in at full bump, highest +0.31 in at +4.7 in
+- Camber and caster change (degrees): Camber: −1.1° at full droop, 0.0° at ride, −5.9° at full bump, highest +0.8° at −3.9 in; Caster change: −6.4° at full droop, 0.0° at ride, +5.3° at full bump
+- Roll center height and track change (in): Roll center height: +10.8 in at full droop, +5.1 in at ride, −2.4 in at full bump, highest +12.1 in at −6.9 in; Track change: −2.11 in at full droop, 0.00 in at ride, +0.19 in at full bump, highest +0.31 in at +4.7 in
 - Coilover motion ratio (in per in): 0.51 at full droop, 0.47 at ride, 0.47 at full bump
 
 Keywords: suspension kinematics, SolidWorks, motion simulation, fabrication
@@ -129,9 +127,8 @@ Results:
 Kinematic curves (plotted on the page, computed from the CAD geometry):
 - Anti-squat (%): 79% at full droop, 26% at ride, 15% at full bump
 - Pinion rotation (degrees): −1.9° at full droop, 0.0° at ride, −4.3° at full bump, highest +0.7° at −5.9 in
-- Wheelbase change (in): −3.23 in at full droop, 0.00 in at ride, −0.86 in at full bump
+- Wheelbase change and roll center height (in): Wheelbase change: −3.23 in at full droop, 0.00 in at ride, −0.86 in at full bump; Roll center height: 25.5 in at full droop, 26.0 in at ride, 26.3 in at full bump
 - Shock motion ratios (in per in): Coilover: 0.54 at full droop, 0.54 at ride, 0.54 at full bump; Bypass: 0.69 at full droop, 0.68 at ride, 0.68 at full bump
-- Roll center height (in): 25.5 in at full droop, 26.0 in at ride, 26.3 in at full bump
 - Roll steer (deg per deg of roll): −0.39 at full droop, 0.00 at ride, +0.19 at full bump
 
 Keywords: suspension design, SolidWorks, motion simulation

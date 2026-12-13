@@ -1,8 +1,8 @@
 {
   "schema": "suspension-portfolio/1",
-  "rev": 42,
-  "rev_id": "joejtmg7",
-  "updated": "2026-12-12",
+  "rev": 43,
+  "rev_id": "w4uhbrku",
+  "updated": "2026-12-13",
   "site": {
     "title": "Baja Race Truck Engineering Portfolio",
     "public_url": "https://cartermalousek.github.io/Engineering-Portfolio/",
@@ -522,15 +522,15 @@
       },
       "charts": [
         {
-          "id": "kc-camber",
-          "title": "Camber",
+          "id": "kc-camber-caster",
+          "title": "Camber and caster change",
           "unit": "°",
           "unit_label": "degrees",
           "digits": 1,
           "signed": true,
           "zero": false,
           "min_span": 2,
-          "note": "Negative means the top of the tire leans inboard. Camber changes 6.7° over the full travel.",
+          "note": "Negative camber means the top of the tire leans inboard; camber changes 6.7° over the full travel. Caster change is measured from ride, and positive tilts the top of the steering axis rearward: the upper arm’s pivot bolt rises 14.4° toward the front (from the bulkhead drawing), so the upper ball joint moves rearward as it rises.",
           "x_label": "Wheel travel",
           "model": "front",
           "band": null,
@@ -540,6 +540,8 @@
               "name": "Camber",
               "column": "",
               "metric": "camber",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -8,
@@ -1186,28 +1188,13 @@
                   -5.8978
                 ]
               ]
-            }
-          ]
-        },
-        {
-          "id": "kc-caster",
-          "title": "Caster change",
-          "unit": "°",
-          "unit_label": "degrees",
-          "digits": 1,
-          "signed": true,
-          "zero": false,
-          "min_span": 2,
-          "note": "Change from ride; positive tilts the top of the steering axis rearward. The upper arm’s pivot bolt rises 14.4° toward the front (from the bulkhead drawing), so the upper ball joint moves rearward as it rises.",
-          "x_label": "Wheel travel",
-          "model": "front",
-          "band": null,
-          "band_label": "",
-          "series": [
+            },
             {
               "name": "Caster change",
               "column": "",
               "metric": "",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -8,
@@ -1346,15 +1333,15 @@
           ]
         },
         {
-          "id": "kc-rch",
-          "title": "Roll center height",
+          "id": "kc-rch-track",
+          "title": "Roll center height and track change",
           "unit": " in",
           "unit_label": "in",
           "digits": 1,
           "signed": true,
           "zero": false,
           "min_span": 4,
-          "note": "Height of the front-view roll center above the ground. It drops below the ground in the last few inches of bump.",
+          "note": "Roll center height is the front-view roll center above the ground; it drops below the ground in the last few inches of bump. Track change is the sideways movement of each tire’s contact patch from ride; positive is outboard.",
           "x_label": "Wheel travel",
           "model": "front",
           "band": null,
@@ -1364,6 +1351,8 @@
               "name": "Roll center height",
               "column": "",
               "metric": "rch",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -8,
@@ -2010,28 +1999,13 @@
                   -2.3923
                 ]
               ]
-            }
-          ]
-        },
-        {
-          "id": "kc-track",
-          "title": "Track change per side",
-          "unit": " in",
-          "unit_label": "in",
-          "digits": 2,
-          "signed": true,
-          "zero": false,
-          "min_span": 1,
-          "note": "Sideways movement of the tire contact patch from ride; positive is outboard.",
-          "x_label": "Wheel travel",
-          "model": "front",
-          "band": null,
-          "band_label": "",
-          "series": [
+            },
             {
               "name": "Track change",
-              "column": "",
+              "column": "Track change per side",
               "metric": "track",
+              "digits": 2,
+              "signed": null,
               "points": [
                 [
                   -8,
@@ -2700,6 +2674,8 @@
               "name": "Motion ratio",
               "column": "",
               "metric": "mr",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -8,
@@ -3667,6 +3643,8 @@
               "name": "Anti-squat",
               "column": "",
               "metric": "as",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -17.217,
@@ -4759,6 +4737,8 @@
               "name": "Pinion rotation",
               "column": "",
               "metric": "pinion",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -17.217,
@@ -5833,15 +5813,15 @@
           ]
         },
         {
-          "id": "kc-wb",
-          "title": "Wheelbase change",
+          "id": "kc-wb-rc",
+          "title": "Wheelbase change and roll center height",
           "unit": " in",
           "unit_label": "in",
           "digits": 2,
           "signed": true,
           "zero": false,
-          "min_span": 1,
-          "note": "Fore-aft axle movement from ride; negative shortens the wheelbase.",
+          "min_span": 4,
+          "note": "Wheelbase change is the fore-aft axle movement from ride; negative shortens the wheelbase. Roll center height is the roll axis above the ground at the axle, from the 3D analysis of the side and top views.",
           "x_label": "Axle travel",
           "model": "rear",
           "band": null,
@@ -5851,6 +5831,8 @@
               "name": "Wheelbase change",
               "column": "",
               "metric": "wb",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -17.217,
@@ -6921,6 +6903,131 @@
                   -0.8629
                 ]
               ]
+            },
+            {
+              "name": "Roll center height",
+              "column": "",
+              "metric": "",
+              "digits": 1,
+              "signed": false,
+              "points": [
+                [
+                  -17.217,
+                  25.453
+                ],
+                [
+                  -17,
+                  25.467
+                ],
+                [
+                  -16,
+                  25.527
+                ],
+                [
+                  -15,
+                  25.581
+                ],
+                [
+                  -14,
+                  25.628
+                ],
+                [
+                  -13,
+                  25.671
+                ],
+                [
+                  -12,
+                  25.708
+                ],
+                [
+                  -11,
+                  25.742
+                ],
+                [
+                  -10,
+                  25.773
+                ],
+                [
+                  -9,
+                  25.802
+                ],
+                [
+                  -8,
+                  25.828
+                ],
+                [
+                  -7,
+                  25.852
+                ],
+                [
+                  -6,
+                  25.875
+                ],
+                [
+                  -5,
+                  25.898
+                ],
+                [
+                  -4,
+                  25.92
+                ],
+                [
+                  -3,
+                  25.942
+                ],
+                [
+                  -2,
+                  25.964
+                ],
+                [
+                  -1,
+                  25.986
+                ],
+                [
+                  0,
+                  26.01
+                ],
+                [
+                  1,
+                  26.035
+                ],
+                [
+                  2,
+                  26.062
+                ],
+                [
+                  3,
+                  26.09
+                ],
+                [
+                  4,
+                  26.121
+                ],
+                [
+                  5,
+                  26.154
+                ],
+                [
+                  6,
+                  26.191
+                ],
+                [
+                  7,
+                  26.23
+                ],
+                [
+                  8,
+                  26.274
+                ],
+                [
+                  9,
+                  26.321
+                ],
+                [
+                  9.3,
+                  26.336
+                ]
+              ]
             }
           ]
         },
@@ -6943,6 +7050,8 @@
               "name": "Coilover",
               "column": "Coilover motion ratio",
               "metric": "mr",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -17.217,
@@ -8018,6 +8127,8 @@
               "name": "Bypass",
               "column": "Bypass motion ratio",
               "metric": "bypass_mr",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -17.217,
@@ -9092,146 +9203,6 @@
           ]
         },
         {
-          "id": "kc-rc",
-          "title": "Roll center height",
-          "unit": " in",
-          "unit_label": "in",
-          "digits": 1,
-          "signed": false,
-          "zero": false,
-          "min_span": 4,
-          "note": "Height of the roll axis above the ground at the axle, from the 3D analysis of the side and top views.",
-          "x_label": "Axle travel",
-          "model": "rear",
-          "band": null,
-          "band_label": "",
-          "series": [
-            {
-              "name": "Roll center height",
-              "column": "",
-              "metric": "",
-              "points": [
-                [
-                  -17.217,
-                  25.453
-                ],
-                [
-                  -17,
-                  25.467
-                ],
-                [
-                  -16,
-                  25.527
-                ],
-                [
-                  -15,
-                  25.581
-                ],
-                [
-                  -14,
-                  25.628
-                ],
-                [
-                  -13,
-                  25.671
-                ],
-                [
-                  -12,
-                  25.708
-                ],
-                [
-                  -11,
-                  25.742
-                ],
-                [
-                  -10,
-                  25.773
-                ],
-                [
-                  -9,
-                  25.802
-                ],
-                [
-                  -8,
-                  25.828
-                ],
-                [
-                  -7,
-                  25.852
-                ],
-                [
-                  -6,
-                  25.875
-                ],
-                [
-                  -5,
-                  25.898
-                ],
-                [
-                  -4,
-                  25.92
-                ],
-                [
-                  -3,
-                  25.942
-                ],
-                [
-                  -2,
-                  25.964
-                ],
-                [
-                  -1,
-                  25.986
-                ],
-                [
-                  0,
-                  26.01
-                ],
-                [
-                  1,
-                  26.035
-                ],
-                [
-                  2,
-                  26.062
-                ],
-                [
-                  3,
-                  26.09
-                ],
-                [
-                  4,
-                  26.121
-                ],
-                [
-                  5,
-                  26.154
-                ],
-                [
-                  6,
-                  26.191
-                ],
-                [
-                  7,
-                  26.23
-                ],
-                [
-                  8,
-                  26.274
-                ],
-                [
-                  9,
-                  26.321
-                ],
-                [
-                  9.3,
-                  26.336
-                ]
-              ]
-            }
-          ]
-        },
-        {
           "id": "kc-rs",
           "title": "Roll steer",
           "unit": "",
@@ -9250,6 +9221,8 @@
               "name": "Roll steer",
               "column": "",
               "metric": "",
+              "digits": null,
+              "signed": null,
               "points": [
                 [
                   -17.217,
@@ -59041,5 +59014,5 @@
       }
     }
   },
-  "exported_at": "2026-12-12T18:27:57.673Z"
+  "exported_at": "2026-12-13T17:58:57.359Z"
 }
