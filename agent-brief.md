@@ -3,7 +3,7 @@
 Agent brief exported from the portfolio site. Use only the facts here when writing applications; don’t add numbers, tools or claims that aren’t listed.
 
 Portfolio: https://cartermalousek.github.io/Engineering-Portfolio/
-Last published: 2026-12-13
+Last published: 2026-12-14
 
 ## Profile
 
@@ -22,7 +22,7 @@ Skills:
 
 ## Projects
 
-### Long-travel front suspension
+### Long-Travel Front Suspension
 Link: https://cartermalousek.github.io/Engineering-Portfolio/#front-long-travel
 One-liner: Designed and built trophy-truck-style IFS for my Toyota truck.
 Vehicle: Baja Class 3 truck, Toyota Prado frame
@@ -82,7 +82,7 @@ Keywords: suspension kinematics, SolidWorks, motion simulation, fabrication
 
 Evidence on the page: 3 CAD views, 4 drawings, 15 build photos
 
-### 4-link rear suspension
+### 4-Link Rear Suspension
 Link: https://cartermalousek.github.io/Engineering-Portfolio/#rear-suspension
 Vehicle: Baja Class 3 truck, Toyota Prado frame
 Role: Designer, Engineer, Fabricator

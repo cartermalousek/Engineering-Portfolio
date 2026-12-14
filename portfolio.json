@@ -1,8 +1,8 @@
 {
   "schema": "suspension-portfolio/1",
-  "rev": 43,
-  "rev_id": "w4uhbrku",
-  "updated": "2026-12-13",
+  "rev": 44,
+  "rev_id": "wud2rdkf",
+  "updated": "2026-12-14",
   "site": {
     "title": "Baja Race Truck Engineering Portfolio",
     "public_url": "https://cartermalousek.github.io/Engineering-Portfolio/",
@@ -62,7 +62,7 @@
     {
       "slug": "front-long-travel",
       "slug_history": [],
-      "title": "Long-travel front suspension",
+      "title": "Long-Travel Front Suspension",
       "subtitle": "Independent front suspension for the Baja truck",
       "status": "published",
       "vehicle": "Baja Class 3 truck, Toyota Prado frame",
@@ -3333,7 +3333,7 @@
     {
       "slug": "rear-suspension",
       "slug_history": [],
-      "title": "4-link rear suspension",
+      "title": "4-Link Rear Suspension",
       "subtitle": "Triangulated 4-link rear suspension",
       "status": "published",
       "vehicle": "Baja Class 3 truck, Toyota Prado frame",
@@ -59014,5 +59014,5 @@
       }
     }
   },
-  "exported_at": "2026-12-13T17:58:57.359Z"
+  "exported_at": "2026-12-14T21:30:35.363Z"
 }
